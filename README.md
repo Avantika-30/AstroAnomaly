@@ -46,4 +46,4 @@ Either way, this only says which features stood out. Deciding what the star actu
 
 
 Author:
-Avantika Mall, first-year BSMS Physics. GitHub: Avantika-30
+Avantika Mall
